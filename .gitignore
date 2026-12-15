@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Flower_Classification_Submission.zip
+raw_dataset/
+Dataset_Clean/
+fresh_test/
+garden_rose_test/
+new_demo_images/
+prediction_images/
+prediction_images_round1/
+rejected_*/
+backups/

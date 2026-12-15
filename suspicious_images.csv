@@ -1,0 +1,399 @@
+Class,Filename,Path,Prediction,Correct Score,Status
+frangipani,frangipani_329686748.jpg,raw_dataset\frangipani\frangipani_329686748.jpg,a photo of blooming hibiscus flowers,33.12,REVIEW
+frangipani,frangipani_330721763.jpg,raw_dataset\frangipani\frangipani_330721763.jpg,a photo of blooming hibiscus flowers,29.1,REVIEW
+frangipani,frangipani_332385292.jpg,raw_dataset\frangipani\frangipani_332385292.jpg,a photo of blooming hibiscus flowers,0.31,REVIEW
+frangipani,frangipani_332922895.jpg,raw_dataset\frangipani\frangipani_332922895.jpg,a photo of blooming lotus flowers,13.1,REVIEW
+frangipani,frangipani_333058827.jpg,raw_dataset\frangipani\frangipani_333058827.jpg,a photo of tree branches without flowers,7.89,REVIEW
+frangipani,frangipani_333058923.jpg,raw_dataset\frangipani\frangipani_333058923.jpg,a photo of tree branches without flowers,7.89,REVIEW
+frangipani,frangipani_333686621.jpg,raw_dataset\frangipani\frangipani_333686621.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_333686622.jpg,raw_dataset\frangipani\frangipani_333686622.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_334373672.jpg,raw_dataset\frangipani\frangipani_334373672.jpg,a photo of blooming hibiscus flowers,2.8,REVIEW
+frangipani,frangipani_335034061.jpg,raw_dataset\frangipani\frangipani_335034061.jpg,a photo of green leaves without flowers,0.11,REVIEW
+frangipani,frangipani_335638162.jpg,raw_dataset\frangipani\frangipani_335638162.jpg,a photo of green leaves without flowers,4.23,REVIEW
+frangipani,frangipani_336652888.jpg,raw_dataset\frangipani\frangipani_336652888.jpg,a photo of tree branches without flowers,21.72,REVIEW
+frangipani,frangipani_338607882.jpg,raw_dataset\frangipani\frangipani_338607882.jpg,a photo of tree branches without flowers,6.26,REVIEW
+frangipani,frangipani_339770810.jpg,raw_dataset\frangipani\frangipani_339770810.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_341641685.jpg,raw_dataset\frangipani\frangipani_341641685.jpg,a photo of blooming rose flowers,10.31,REVIEW
+frangipani,frangipani_341842446.jpg,raw_dataset\frangipani\frangipani_341842446.jpg,a photo of blooming hibiscus flowers,28.5,REVIEW
+frangipani,frangipani_342836333.jpg,raw_dataset\frangipani\frangipani_342836333.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_343211439.jpg,raw_dataset\frangipani\frangipani_343211439.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_343624962.jpg,raw_dataset\frangipani\frangipani_343624962.jpg,a landscape without visible flowers,0.25,REVIEW
+frangipani,frangipani_344631983.jpg,raw_dataset\frangipani\frangipani_344631983.jpg,a photo of green leaves without flowers,34.75,REVIEW
+frangipani,frangipani_344771132.jpg,raw_dataset\frangipani\frangipani_344771132.jpg,a photo of green leaves without flowers,0.24,REVIEW
+frangipani,frangipani_344771162.jpg,raw_dataset\frangipani\frangipani_344771162.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_346668137.jpg,raw_dataset\frangipani\frangipani_346668137.jpg,a photo of green leaves without flowers,8.5,REVIEW
+frangipani,frangipani_348287390.jpg,raw_dataset\frangipani\frangipani_348287390.jpg,a photo of a caterpillar,0.01,REVIEW
+frangipani,frangipani_348615350.jpg,raw_dataset\frangipani\frangipani_348615350.jpg,a photo of green leaves without flowers,0.92,REVIEW
+frangipani,frangipani_352503251.jpg,raw_dataset\frangipani\frangipani_352503251.jpg,a photo of green leaves without flowers,21.71,REVIEW
+frangipani,frangipani_352728928.jpg,raw_dataset\frangipani\frangipani_352728928.jpg,a photo of green leaves without flowers,10.1,REVIEW
+frangipani,frangipani_353260209.jpg,raw_dataset\frangipani\frangipani_353260209.jpg,a photo of tree branches without flowers,0.06,REVIEW
+frangipani,frangipani_353442177.jpg,raw_dataset\frangipani\frangipani_353442177.jpg,a photo of blooming hibiscus flowers,29.69,REVIEW
+frangipani,frangipani_354027033.jpg,raw_dataset\frangipani\frangipani_354027033.jpg,a photo of blooming hibiscus flowers,4.87,REVIEW
+frangipani,frangipani_354999673.jpg,raw_dataset\frangipani\frangipani_354999673.jpg,a photo of tree branches without flowers,14.5,REVIEW
+frangipani,frangipani_364532333.jpg,raw_dataset\frangipani\frangipani_364532333.jpg,a photo of green leaves without flowers,8.54,REVIEW
+frangipani,frangipani_367555778.jpg,raw_dataset\frangipani\frangipani_367555778.jpg,a photo of green leaves without flowers,10.12,REVIEW
+frangipani,frangipani_370687689.jpg,raw_dataset\frangipani\frangipani_370687689.jpg,a photo of blooming hibiscus flowers,7.35,REVIEW
+frangipani,frangipani_372053251.jpg,raw_dataset\frangipani\frangipani_372053251.jpg,a photo of blooming rose flowers,18.96,REVIEW
+frangipani,frangipani_372153954.jpg,raw_dataset\frangipani\frangipani_372153954.jpg,a photo of green leaves without flowers,0.88,REVIEW
+frangipani,frangipani_375417054.jpg,raw_dataset\frangipani\frangipani_375417054.jpg,a photo of blooming rose flowers,11.22,REVIEW
+frangipani,frangipani_375417345.jpg,raw_dataset\frangipani\frangipani_375417345.jpg,a photo of blooming hibiscus flowers,40.61,REVIEW
+frangipani,frangipani_376797221.jpg,raw_dataset\frangipani\frangipani_376797221.jpg,a photo of green leaves without flowers,6.72,REVIEW
+frangipani,frangipani_377089559.jpg,raw_dataset\frangipani\frangipani_377089559.jpg,a photo of blooming hibiscus flowers,34.42,REVIEW
+frangipani,frangipani_377227094.jpg,raw_dataset\frangipani\frangipani_377227094.jpg,a photo of green leaves without flowers,0.56,REVIEW
+frangipani,frangipani_379644552.jpg,raw_dataset\frangipani\frangipani_379644552.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_379801261.jpg,raw_dataset\frangipani\frangipani_379801261.jpg,a photo of green leaves without flowers,1.06,REVIEW
+frangipani,frangipani_379833869.jpg,raw_dataset\frangipani\frangipani_379833869.jpg,a photo of green leaves without flowers,0.05,REVIEW
+frangipani,frangipani_380199728.jpg,raw_dataset\frangipani\frangipani_380199728.jpg,a photo of green leaves without flowers,0.33,REVIEW
+frangipani,frangipani_382056708.jpg,raw_dataset\frangipani\frangipani_382056708.jpg,a photo of tree branches without flowers,20.55,REVIEW
+frangipani,frangipani_383939833.jpg,raw_dataset\frangipani\frangipani_383939833.jpg,a photo of green leaves without flowers,5.24,REVIEW
+frangipani,frangipani_386753338.jpg,raw_dataset\frangipani\frangipani_386753338.jpg,a photo of blooming rose flowers,14.14,REVIEW
+frangipani,frangipani_387051958.jpg,raw_dataset\frangipani\frangipani_387051958.jpg,a photo of blooming tagetes marigold flowers,36.68,REVIEW
+frangipani,frangipani_387102292.jpg,raw_dataset\frangipani\frangipani_387102292.jpg,a photo of tree branches without flowers,0.99,REVIEW
+frangipani,frangipani_387110510.jpg,raw_dataset\frangipani\frangipani_387110510.jpg,a photo of green leaves without flowers,0.04,REVIEW
+frangipani,frangipani_387290036.jpg,raw_dataset\frangipani\frangipani_387290036.jpg,a photo of green leaves without flowers,0.72,REVIEW
+frangipani,frangipani_387290053.jpg,raw_dataset\frangipani\frangipani_387290053.jpg,a photo of green leaves without flowers,1.11,REVIEW
+frangipani,frangipani_387481382.jpg,raw_dataset\frangipani\frangipani_387481382.jpg,a photo of a diseased leaf,0.0,REVIEW
+frangipani,frangipani_387654063.jpg,raw_dataset\frangipani\frangipani_387654063.jpg,a photo of tree branches without flowers,0.03,REVIEW
+frangipani,frangipani_388258706.jpg,raw_dataset\frangipani\frangipani_388258706.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_389040501.jpg,raw_dataset\frangipani\frangipani_389040501.jpg,a photo of green leaves without flowers,0.5,REVIEW
+frangipani,frangipani_389059072.jpg,raw_dataset\frangipani\frangipani_389059072.jpg,a photo of green leaves without flowers,1.26,REVIEW
+frangipani,frangipani_389236303.jpg,raw_dataset\frangipani\frangipani_389236303.jpg,a photo of a diseased leaf,0.0,REVIEW
+frangipani,frangipani_389585021.jpg,raw_dataset\frangipani\frangipani_389585021.jpg,a photo of green leaves without flowers,3.01,REVIEW
+frangipani,frangipani_390226316.jpg,raw_dataset\frangipani\frangipani_390226316.jpg,a photo of a diseased leaf,0.0,REVIEW
+frangipani,frangipani_390419389.jpg,raw_dataset\frangipani\frangipani_390419389.jpg,a photo of a diseased leaf,0.0,REVIEW
+frangipani,frangipani_390669759.jpg,raw_dataset\frangipani\frangipani_390669759.jpg,a photo of green leaves without flowers,0.04,REVIEW
+frangipani,frangipani_390741006.jpg,raw_dataset\frangipani\frangipani_390741006.jpg,a photo of blooming hibiscus flowers,0.61,REVIEW
+frangipani,frangipani_391722260.jpg,raw_dataset\frangipani\frangipani_391722260.jpg,a photo of tree branches without flowers,0.28,REVIEW
+frangipani,frangipani_393672770.jpg,raw_dataset\frangipani\frangipani_393672770.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_394243520.jpg,raw_dataset\frangipani\frangipani_394243520.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_394639881.jpg,raw_dataset\frangipani\frangipani_394639881.jpg,a photo of tree branches without flowers,2.39,REVIEW
+frangipani,frangipani_395405112.jpg,raw_dataset\frangipani\frangipani_395405112.jpg,a photo of green leaves without flowers,6.35,REVIEW
+frangipani,frangipani_396273388.jpg,raw_dataset\frangipani\frangipani_396273388.jpg,a photo of green leaves without flowers,40.3,REVIEW
+frangipani,frangipani_397613310.jpg,raw_dataset\frangipani\frangipani_397613310.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_397613372.jpg,raw_dataset\frangipani\frangipani_397613372.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_397614641.jpg,raw_dataset\frangipani\frangipani_397614641.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_398191882.jpg,raw_dataset\frangipani\frangipani_398191882.jpg,a photo of green leaves without flowers,2.67,REVIEW
+frangipani,frangipani_398504414.jpg,raw_dataset\frangipani\frangipani_398504414.jpg,a photo of tree branches without flowers,0.25,REVIEW
+frangipani,frangipani_398505139.jpg,raw_dataset\frangipani\frangipani_398505139.jpg,a photo of tree branches without flowers,0.06,REVIEW
+frangipani,frangipani_398874508.jpg,raw_dataset\frangipani\frangipani_398874508.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_399335002.jpg,raw_dataset\frangipani\frangipani_399335002.jpg,a photo of green leaves without flowers,14.61,REVIEW
+frangipani,frangipani_399765411.jpg,raw_dataset\frangipani\frangipani_399765411.jpg,a photo of a diseased leaf,0.0,REVIEW
+frangipani,frangipani_399879313.jpg,raw_dataset\frangipani\frangipani_399879313.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_399889748.jpg,raw_dataset\frangipani\frangipani_399889748.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_399915836.jpg,raw_dataset\frangipani\frangipani_399915836.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_400352069.jpg,raw_dataset\frangipani\frangipani_400352069.jpg,a photo of green leaves without flowers,5.78,REVIEW
+frangipani,frangipani_400487066.jpg,raw_dataset\frangipani\frangipani_400487066.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_401012324.jpg,raw_dataset\frangipani\frangipani_401012324.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_401501718.jpg,raw_dataset\frangipani\frangipani_401501718.jpg,a photo of green leaves without flowers,28.87,REVIEW
+frangipani,frangipani_401692594.jpg,raw_dataset\frangipani\frangipani_401692594.jpg,a photo of green leaves without flowers,37.16,REVIEW
+frangipani,frangipani_402322976.jpg,raw_dataset\frangipani\frangipani_402322976.jpg,a landscape without visible flowers,0.13,REVIEW
+frangipani,frangipani_402368176.jpg,raw_dataset\frangipani\frangipani_402368176.jpg,a landscape without visible flowers,0.01,REVIEW
+frangipani,frangipani_402617222.jpg,raw_dataset\frangipani\frangipani_402617222.jpg,a photo of an insect or butterfly,0.03,REVIEW
+frangipani,frangipani_402651752.jpg,raw_dataset\frangipani\frangipani_402651752.jpg,a landscape without visible flowers,0.02,REVIEW
+frangipani,frangipani_403189136.jpg,raw_dataset\frangipani\frangipani_403189136.jpg,a photo of green leaves without flowers,0.03,REVIEW
+frangipani,frangipani_403264279.jpg,raw_dataset\frangipani\frangipani_403264279.jpg,a photo of tree branches without flowers,1.41,REVIEW
+frangipani,frangipani_403366996.jpg,raw_dataset\frangipani\frangipani_403366996.jpg,a landscape without visible flowers,21.1,REVIEW
+frangipani,frangipani_403381756.jpg,raw_dataset\frangipani\frangipani_403381756.jpg,a photo of green leaves without flowers,0.33,REVIEW
+frangipani,frangipani_403387367.jpg,raw_dataset\frangipani\frangipani_403387367.jpg,a photo of green leaves without flowers,0.41,REVIEW
+frangipani,frangipani_403402481.jpg,raw_dataset\frangipani\frangipani_403402481.jpg,a photo of green leaves without flowers,0.05,REVIEW
+frangipani,frangipani_403448979.jpg,raw_dataset\frangipani\frangipani_403448979.jpg,a photo of tree branches without flowers,14.14,REVIEW
+frangipani,frangipani_403502544.jpg,raw_dataset\frangipani\frangipani_403502544.jpg,a photo of green leaves without flowers,27.35,REVIEW
+frangipani,frangipani_403544168.jpg,raw_dataset\frangipani\frangipani_403544168.jpg,a photo of green leaves without flowers,2.13,REVIEW
+frangipani,frangipani_405239775.jpg,raw_dataset\frangipani\frangipani_405239775.jpg,a photo of tree branches without flowers,2.43,REVIEW
+frangipani,frangipani_405288609.jpg,raw_dataset\frangipani\frangipani_405288609.jpg,a photo of green leaves without flowers,0.11,REVIEW
+frangipani,frangipani_405456453.jpg,raw_dataset\frangipani\frangipani_405456453.jpg,a photo of green leaves without flowers,0.01,REVIEW
+frangipani,frangipani_405700020.jpg,raw_dataset\frangipani\frangipani_405700020.jpg,a photo of green leaves without flowers,0.13,REVIEW
+frangipani,frangipani_406406851.jpg,raw_dataset\frangipani\frangipani_406406851.jpg,a photo of green leaves without flowers,0.55,REVIEW
+frangipani,frangipani_406445466.jpg,raw_dataset\frangipani\frangipani_406445466.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_406446774.jpg,raw_dataset\frangipani\frangipani_406446774.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_406753813.jpg,raw_dataset\frangipani\frangipani_406753813.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_406968430.jpg,raw_dataset\frangipani\frangipani_406968430.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_407060180.jpg,raw_dataset\frangipani\frangipani_407060180.jpg,a photo of a caterpillar,2.56,REVIEW
+frangipani,frangipani_407060215.jpg,raw_dataset\frangipani\frangipani_407060215.jpg,a photo of a diseased leaf,0.63,REVIEW
+frangipani,frangipani_407060274.jpg,raw_dataset\frangipani\frangipani_407060274.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_407060336.jpg,raw_dataset\frangipani\frangipani_407060336.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_407094017.jpg,raw_dataset\frangipani\frangipani_407094017.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_407109595.jpg,raw_dataset\frangipani\frangipani_407109595.jpg,a photo of green leaves without flowers,0.01,REVIEW
+frangipani,frangipani_407114240.jpg,raw_dataset\frangipani\frangipani_407114240.jpg,a photo of tree branches without flowers,18.95,REVIEW
+frangipani,frangipani_407114242.jpg,raw_dataset\frangipani\frangipani_407114242.jpg,a photo of green leaves without flowers,2.16,REVIEW
+frangipani,frangipani_407114248.jpg,raw_dataset\frangipani\frangipani_407114248.jpg,a photo of tree branches without flowers,1.02,REVIEW
+frangipani,frangipani_407654726.jpg,raw_dataset\frangipani\frangipani_407654726.jpg,a photo of green leaves without flowers,0.0,REVIEW
+frangipani,frangipani_408301059.jpg,raw_dataset\frangipani\frangipani_408301059.jpg,a photo of blooming rose flowers,6.08,REVIEW
+frangipani,frangipani_408487411.jpg,raw_dataset\frangipani\frangipani_408487411.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_408865563.jpg,raw_dataset\frangipani\frangipani_408865563.jpg,a photo of blooming lotus flowers,0.44,REVIEW
+frangipani,frangipani_410664624.jpg,raw_dataset\frangipani\frangipani_410664624.jpg,a photo of blooming lotus flowers,10.29,REVIEW
+frangipani,frangipani_411102786.jpg,raw_dataset\frangipani\frangipani_411102786.jpg,a photo of a diseased leaf,0.0,REVIEW
+frangipani,frangipani_411461127.jpg,raw_dataset\frangipani\frangipani_411461127.jpg,a photo of blooming hibiscus flowers,8.3,REVIEW
+frangipani,frangipani_411582494.jpg,raw_dataset\frangipani\frangipani_411582494.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_411890364.jpg,raw_dataset\frangipani\frangipani_411890364.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_411972473.jpg,raw_dataset\frangipani\frangipani_411972473.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_412508465.jpg,raw_dataset\frangipani\frangipani_412508465.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_412509393.jpg,raw_dataset\frangipani\frangipani_412509393.jpg,a photo of tree branches without flowers,1.72,REVIEW
+frangipani,frangipani_412509796.jpg,raw_dataset\frangipani\frangipani_412509796.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_412549194.jpg,raw_dataset\frangipani\frangipani_412549194.jpg,a landscape without visible flowers,1.51,REVIEW
+frangipani,frangipani_412592992.jpg,raw_dataset\frangipani\frangipani_412592992.jpg,a photo of tree branches without flowers,6.04,REVIEW
+frangipani,frangipani_412619054.jpg,raw_dataset\frangipani\frangipani_412619054.jpg,a photo of a caterpillar,0.02,REVIEW
+frangipani,frangipani_413360395.jpg,raw_dataset\frangipani\frangipani_413360395.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_414393276.jpg,raw_dataset\frangipani\frangipani_414393276.jpg,a photo of a diseased leaf,0.28,REVIEW
+frangipani,frangipani_414750622.jpg,raw_dataset\frangipani\frangipani_414750622.jpg,a photo of green leaves without flowers,0.06,REVIEW
+frangipani,frangipani_414750674.jpg,raw_dataset\frangipani\frangipani_414750674.jpg,a photo of tree branches without flowers,0.48,REVIEW
+frangipani,frangipani_415113536.jpg,raw_dataset\frangipani\frangipani_415113536.jpg,a photo of tree branches without flowers,1.5,REVIEW
+frangipani,frangipani_415235014.jpg,raw_dataset\frangipani\frangipani_415235014.jpg,a photo of blooming hibiscus flowers,4.17,REVIEW
+frangipani,frangipani_415482297.jpg,raw_dataset\frangipani\frangipani_415482297.jpg,a photo of blooming hibiscus flowers,20.59,REVIEW
+frangipani,frangipani_415543397.jpg,raw_dataset\frangipani\frangipani_415543397.jpg,a photo of blooming hibiscus flowers,23.96,REVIEW
+frangipani,frangipani_416288745.jpg,raw_dataset\frangipani\frangipani_416288745.jpg,a photo of green leaves without flowers,33.34,REVIEW
+frangipani,frangipani_416404628.jpg,raw_dataset\frangipani\frangipani_416404628.jpg,a photo of a diseased leaf,0.01,REVIEW
+frangipani,frangipani_416652063.jpg,raw_dataset\frangipani\frangipani_416652063.jpg,a photo of a caterpillar,0.0,REVIEW
+frangipani,frangipani_416745635.jpg,raw_dataset\frangipani\frangipani_416745635.jpg,a photo of a caterpillar,0.11,REVIEW
+frangipani,frangipani_416797520.jpg,raw_dataset\frangipani\frangipani_416797520.jpg,a photo of an insect or butterfly,0.0,REVIEW
+frangipani,frangipani_416976954.jpg,raw_dataset\frangipani\frangipani_416976954.jpg,a photo of blooming hibiscus flowers,16.04,REVIEW
+hibiscus,hibiscus_253469535.jpg,raw_dataset\hibiscus\hibiscus_253469535.jpg,a photo of green leaves without flowers,0.39,REVIEW
+hibiscus,hibiscus_253572188.jpg,raw_dataset\hibiscus\hibiscus_253572188.jpg,a photo of green leaves without flowers,1.4,REVIEW
+hibiscus,hibiscus_255618553.jpg,raw_dataset\hibiscus\hibiscus_255618553.jpg,a photo of blooming rose flowers,8.61,REVIEW
+hibiscus,hibiscus_256566447.jpg,raw_dataset\hibiscus\hibiscus_256566447.jpg,a photo of blooming rose flowers,7.7,REVIEW
+hibiscus,hibiscus_257602794.jpg,raw_dataset\hibiscus\hibiscus_257602794.jpg,a photo of green leaves without flowers,2.97,REVIEW
+hibiscus,hibiscus_258179341.jpg,raw_dataset\hibiscus\hibiscus_258179341.jpg,a photo of green leaves without flowers,15.35,REVIEW
+hibiscus,hibiscus_259851997.jpg,raw_dataset\hibiscus\hibiscus_259851997.jpg,a photo of green leaves without flowers,3.59,REVIEW
+hibiscus,hibiscus_260839068.jpg,raw_dataset\hibiscus\hibiscus_260839068.jpg,a photo of an insect or butterfly,36.45,REVIEW
+hibiscus,hibiscus_261208013.jpg,raw_dataset\hibiscus\hibiscus_261208013.jpg,a photo of blooming rose flowers,3.96,REVIEW
+hibiscus,hibiscus_261517068.jpg,raw_dataset\hibiscus\hibiscus_261517068.jpg,a photo of blooming plumeria frangipani flowers,16.3,REVIEW
+hibiscus,hibiscus_263564032.jpg,raw_dataset\hibiscus\hibiscus_263564032.jpg,a photo of blooming rose flowers,28.67,REVIEW
+hibiscus,hibiscus_263751766.jpg,raw_dataset\hibiscus\hibiscus_263751766.jpg,a photo of green leaves without flowers,9.99,REVIEW
+hibiscus,hibiscus_263928226.jpg,raw_dataset\hibiscus\hibiscus_263928226.jpg,a photo of blooming rose flowers,7.0,REVIEW
+hibiscus,hibiscus_272190995.jpg,raw_dataset\hibiscus\hibiscus_272190995.jpg,a photo of green leaves without flowers,4.13,REVIEW
+hibiscus,hibiscus_272190999.jpg,raw_dataset\hibiscus\hibiscus_272190999.jpg,a photo of blooming plumeria frangipani flowers,26.33,REVIEW
+hibiscus,hibiscus_272198566.jpg,raw_dataset\hibiscus\hibiscus_272198566.jpg,a photo of green leaves without flowers,1.42,REVIEW
+hibiscus,hibiscus_273165725.jpg,raw_dataset\hibiscus\hibiscus_273165725.jpg,a photo of green leaves without flowers,30.34,REVIEW
+hibiscus,hibiscus_274482892.jpg,raw_dataset\hibiscus\hibiscus_274482892.jpg,a photo of a diseased leaf,0.05,REVIEW
+hibiscus,hibiscus_274712044.jpg,raw_dataset\hibiscus\hibiscus_274712044.jpg,a photo of green leaves without flowers,0.91,REVIEW
+hibiscus,hibiscus_275506902.jpg,raw_dataset\hibiscus\hibiscus_275506902.jpg,a photo of blooming rose flowers,12.0,REVIEW
+hibiscus,hibiscus_275518791.jpg,raw_dataset\hibiscus\hibiscus_275518791.jpg,a photo of green leaves without flowers,0.6,REVIEW
+hibiscus,hibiscus_275795749.jpg,raw_dataset\hibiscus\hibiscus_275795749.jpg,a photo of green leaves without flowers,0.34,REVIEW
+hibiscus,hibiscus_276937128.jpg,raw_dataset\hibiscus\hibiscus_276937128.jpg,a photo of green leaves without flowers,12.64,REVIEW
+hibiscus,hibiscus_278177146.jpg,raw_dataset\hibiscus\hibiscus_278177146.jpg,a photo of green leaves without flowers,23.8,REVIEW
+hibiscus,hibiscus_279305087.jpg,raw_dataset\hibiscus\hibiscus_279305087.jpg,a photo of blooming lotus flowers,15.96,REVIEW
+hibiscus,hibiscus_283677886.jpg,raw_dataset\hibiscus\hibiscus_283677886.jpg,a photo of green leaves without flowers,5.02,REVIEW
+hibiscus,hibiscus_284135816.jpg,raw_dataset\hibiscus\hibiscus_284135816.jpg,a photo of green leaves without flowers,9.18,REVIEW
+hibiscus,hibiscus_284140723.jpg,raw_dataset\hibiscus\hibiscus_284140723.jpg,a photo of green leaves without flowers,1.06,REVIEW
+hibiscus,hibiscus_290383096.jpg,raw_dataset\hibiscus\hibiscus_290383096.jpg,a photo of blooming lotus flowers,20.7,REVIEW
+hibiscus,hibiscus_291405776.jpg,raw_dataset\hibiscus\hibiscus_291405776.jpg,a photo of a caterpillar,0.06,REVIEW
+hibiscus,hibiscus_293311392.jpg,raw_dataset\hibiscus\hibiscus_293311392.jpg,a photo of green leaves without flowers,2.69,REVIEW
+hibiscus,hibiscus_296583525.jpg,raw_dataset\hibiscus\hibiscus_296583525.jpg,a photo of green leaves without flowers,1.94,REVIEW
+hibiscus,hibiscus_301076881.jpg,raw_dataset\hibiscus\hibiscus_301076881.jpg,a photo of green leaves without flowers,12.87,REVIEW
+hibiscus,hibiscus_301742852.jpg,raw_dataset\hibiscus\hibiscus_301742852.jpg,a photo of green leaves without flowers,12.24,REVIEW
+hibiscus,hibiscus_304077472.jpg,raw_dataset\hibiscus\hibiscus_304077472.jpg,a photo of green leaves without flowers,0.31,REVIEW
+hibiscus,hibiscus_305025145.jpg,raw_dataset\hibiscus\hibiscus_305025145.jpg,a photo of blooming lotus flowers,21.64,REVIEW
+hibiscus,hibiscus_305764954.jpg,raw_dataset\hibiscus\hibiscus_305764954.jpg,a photo of green leaves without flowers,1.61,REVIEW
+hibiscus,hibiscus_306276887.jpg,raw_dataset\hibiscus\hibiscus_306276887.jpg,a photo of green leaves without flowers,0.36,REVIEW
+hibiscus,hibiscus_318574777.jpg,raw_dataset\hibiscus\hibiscus_318574777.jpg,a photo of blooming rose flowers,17.73,REVIEW
+hibiscus,hibiscus_318951119.jpg,raw_dataset\hibiscus\hibiscus_318951119.jpg,a photo of tree branches without flowers,2.56,REVIEW
+hibiscus,hibiscus_320623294.jpg,raw_dataset\hibiscus\hibiscus_320623294.jpg,a photo of green leaves without flowers,1.88,REVIEW
+hibiscus,hibiscus_322383887.jpg,raw_dataset\hibiscus\hibiscus_322383887.jpg,a photo of blooming lotus flowers,12.35,REVIEW
+hibiscus,hibiscus_335601328.jpg,raw_dataset\hibiscus\hibiscus_335601328.jpg,a photo of blooming rose flowers,26.41,REVIEW
+hibiscus,hibiscus_337299854.jpg,raw_dataset\hibiscus\hibiscus_337299854.jpg,a photo of blooming rose flowers,24.99,REVIEW
+hibiscus,hibiscus_339362571.jpg,raw_dataset\hibiscus\hibiscus_339362571.jpg,a photo of a diseased leaf,1.42,REVIEW
+hibiscus,hibiscus_352416144.jpg,raw_dataset\hibiscus\hibiscus_352416144.jpg,a photo of blooming rose flowers,12.47,REVIEW
+hibiscus,hibiscus_353893315.jpg,raw_dataset\hibiscus\hibiscus_353893315.jpg,a photo of blooming rose flowers,37.32,REVIEW
+hibiscus,hibiscus_357199024.jpg,raw_dataset\hibiscus\hibiscus_357199024.jpg,a photo of green leaves without flowers,7.37,REVIEW
+hibiscus,hibiscus_357446289.jpg,raw_dataset\hibiscus\hibiscus_357446289.jpg,a photo of blooming rose flowers,12.43,REVIEW
+hibiscus,hibiscus_363958783.jpg,raw_dataset\hibiscus\hibiscus_363958783.jpg,a photo of green leaves without flowers,0.67,REVIEW
+hibiscus,hibiscus_365397675.jpg,raw_dataset\hibiscus\hibiscus_365397675.jpg,a photo of green leaves without flowers,0.6,REVIEW
+hibiscus,hibiscus_365397984.jpg,raw_dataset\hibiscus\hibiscus_365397984.jpg,a photo of green leaves without flowers,22.91,REVIEW
+hibiscus,hibiscus_377092179.jpg,raw_dataset\hibiscus\hibiscus_377092179.jpg,a photo of green leaves without flowers,0.42,REVIEW
+hibiscus,hibiscus_377316718.jpg,raw_dataset\hibiscus\hibiscus_377316718.jpg,a photo of blooming rose flowers,18.3,REVIEW
+hibiscus,hibiscus_399444428.jpg,raw_dataset\hibiscus\hibiscus_399444428.jpg,a photo of green leaves without flowers,30.9,REVIEW
+hibiscus,hibiscus_413275851.jpg,raw_dataset\hibiscus\hibiscus_413275851.jpg,a photo of a diseased leaf,0.03,REVIEW
+lotus,lotus_106928702.jpg,raw_dataset\lotus\lotus_106928702.jpg,a landscape without visible flowers,32.64,REVIEW
+lotus,lotus_11761567.jpg,raw_dataset\lotus\lotus_11761567.jpg,a photo of a diseased leaf,44.4,REVIEW
+lotus,lotus_129966883.jpg,raw_dataset\lotus\lotus_129966883.jpg,a landscape without visible flowers,9.49,REVIEW
+lotus,lotus_143655108.jpg,raw_dataset\lotus\lotus_143655108.jpg,a photo of a diseased leaf,7.7,REVIEW
+lotus,lotus_145652725.jpg,raw_dataset\lotus\lotus_145652725.jpg,a photo of an insect or butterfly,30.62,REVIEW
+lotus,lotus_147816382.jpg,raw_dataset\lotus\lotus_147816382.jpg,a photo of green leaves without flowers,41.25,REVIEW
+lotus,lotus_153738237.jpg,raw_dataset\lotus\lotus_153738237.jpg,a photo of blooming rose flowers,10.01,REVIEW
+lotus,lotus_154984412.jpg,raw_dataset\lotus\lotus_154984412.jpg,a photo of a diseased leaf,36.98,REVIEW
+lotus,lotus_177693696.jpg,raw_dataset\lotus\lotus_177693696.jpg,a photo of a diseased leaf,28.49,REVIEW
+lotus,lotus_177696527.jpg,raw_dataset\lotus\lotus_177696527.jpg,a photo of a diseased leaf,0.65,REVIEW
+lotus,lotus_183640264.jpg,raw_dataset\lotus\lotus_183640264.jpg,a photo of a diseased leaf,7.06,REVIEW
+lotus,lotus_18842470.jpg,raw_dataset\lotus\lotus_18842470.jpg,a photo of a caterpillar,0.77,REVIEW
+lotus,lotus_194181436.jpg,raw_dataset\lotus\lotus_194181436.jpg,a photo of a diseased leaf,9.11,REVIEW
+lotus,lotus_19790809.jpg,raw_dataset\lotus\lotus_19790809.jpg,a landscape without visible flowers,0.1,REVIEW
+lotus,lotus_199661420.jpg,raw_dataset\lotus\lotus_199661420.jpg,a landscape without visible flowers,17.6,REVIEW
+lotus,lotus_200788844.jpg,raw_dataset\lotus\lotus_200788844.jpg,a photo of an insect or butterfly,6.62,REVIEW
+lotus,lotus_202982185.jpg,raw_dataset\lotus\lotus_202982185.jpg,a photo of green leaves without flowers,0.51,REVIEW
+lotus,lotus_215032985.jpg,raw_dataset\lotus\lotus_215032985.jpg,a landscape without visible flowers,5.01,REVIEW
+lotus,lotus_223055195.jpg,raw_dataset\lotus\lotus_223055195.jpg,a photo of green leaves without flowers,19.05,REVIEW
+lotus,lotus_22482531.jpg,raw_dataset\lotus\lotus_22482531.jpg,a photo of a diseased leaf,26.97,REVIEW
+lotus,lotus_2453453.jpg,raw_dataset\lotus\lotus_2453453.jpg,a photo of a diseased leaf,6.59,REVIEW
+lotus,lotus_246100990.jpg,raw_dataset\lotus\lotus_246100990.jpg,a photo of a diseased leaf,2.88,REVIEW
+lotus,lotus_2469035.jpg,raw_dataset\lotus\lotus_2469035.jpg,a photo of a diseased leaf,2.92,REVIEW
+lotus,lotus_255149900.jpg,raw_dataset\lotus\lotus_255149900.jpg,a photo of a diseased leaf,8.06,REVIEW
+lotus,lotus_255151035.jpg,raw_dataset\lotus\lotus_255151035.jpg,a photo of a diseased leaf,7.79,REVIEW
+lotus,lotus_258704410.jpg,raw_dataset\lotus\lotus_258704410.jpg,a photo of a diseased leaf,0.78,REVIEW
+lotus,lotus_260725560.jpg,raw_dataset\lotus\lotus_260725560.jpg,a photo of green leaves without flowers,37.95,REVIEW
+lotus,lotus_263463652.jpg,raw_dataset\lotus\lotus_263463652.jpg,a photo of a diseased leaf,4.26,REVIEW
+lotus,lotus_267034986.jpg,raw_dataset\lotus\lotus_267034986.jpg,a photo of a diseased leaf,4.88,REVIEW
+lotus,lotus_267315093.jpg,raw_dataset\lotus\lotus_267315093.jpg,a photo of an insect or butterfly,10.59,REVIEW
+lotus,lotus_269475586.jpg,raw_dataset\lotus\lotus_269475586.jpg,a photo of a diseased leaf,0.33,REVIEW
+lotus,lotus_27467292.jpg,raw_dataset\lotus\lotus_27467292.jpg,a photo of an insect or butterfly,2.11,REVIEW
+lotus,lotus_280743595.jpg,raw_dataset\lotus\lotus_280743595.jpg,a photo of a diseased leaf,27.64,REVIEW
+lotus,lotus_292534575.jpg,raw_dataset\lotus\lotus_292534575.jpg,a photo of green leaves without flowers,34.42,REVIEW
+lotus,lotus_322530590.jpg,raw_dataset\lotus\lotus_322530590.jpg,a photo of green leaves without flowers,8.19,REVIEW
+lotus,lotus_327352177.jpg,raw_dataset\lotus\lotus_327352177.jpg,a photo of a diseased leaf,14.36,REVIEW
+lotus,lotus_328875544.jpg,raw_dataset\lotus\lotus_328875544.jpg,a photo of green leaves without flowers,21.24,REVIEW
+lotus,lotus_330068491.jpg,raw_dataset\lotus\lotus_330068491.jpg,a landscape without visible flowers,41.37,REVIEW
+lotus,lotus_330217192.jpg,raw_dataset\lotus\lotus_330217192.jpg,a landscape without visible flowers,46.76,REVIEW
+lotus,lotus_341823871.jpg,raw_dataset\lotus\lotus_341823871.jpg,a photo of green leaves without flowers,28.48,REVIEW
+lotus,lotus_343587483.jpg,raw_dataset\lotus\lotus_343587483.jpg,a photo of green leaves without flowers,14.82,REVIEW
+lotus,lotus_360800053.jpg,raw_dataset\lotus\lotus_360800053.jpg,a photo of a diseased leaf,15.57,REVIEW
+lotus,lotus_361325070.jpg,raw_dataset\lotus\lotus_361325070.jpg,a landscape without visible flowers,15.36,REVIEW
+lotus,lotus_369964910.jpg,raw_dataset\lotus\lotus_369964910.jpg,a photo of a diseased leaf,9.22,REVIEW
+lotus,lotus_371497443.jpg,raw_dataset\lotus\lotus_371497443.jpg,a photo of green leaves without flowers,0.59,REVIEW
+lotus,lotus_381841469.jpg,raw_dataset\lotus\lotus_381841469.jpg,a photo of green leaves without flowers,4.79,REVIEW
+lotus,lotus_39955244.jpg,raw_dataset\lotus\lotus_39955244.jpg,a landscape without visible flowers,8.84,REVIEW
+lotus,lotus_404053335.jpg,raw_dataset\lotus\lotus_404053335.jpg,a photo of green leaves without flowers,13.11,REVIEW
+lotus,lotus_408597891.jpg,raw_dataset\lotus\lotus_408597891.jpg,a landscape without visible flowers,1.06,REVIEW
+lotus,lotus_412611325.jpg,raw_dataset\lotus\lotus_412611325.jpg,a photo of a diseased leaf,4.83,REVIEW
+lotus,lotus_4639654.jpg,raw_dataset\lotus\lotus_4639654.jpg,a photo of an insect or butterfly,0.03,REVIEW
+lotus,lotus_5307840.jpg,raw_dataset\lotus\lotus_5307840.jpg,a photo of a diseased leaf,19.71,REVIEW
+lotus,lotus_67841438.jpg,raw_dataset\lotus\lotus_67841438.jpg,a photo of an insect or butterfly,5.15,REVIEW
+lotus,lotus_85435386.jpg,raw_dataset\lotus\lotus_85435386.jpg,a landscape without visible flowers,36.71,REVIEW
+lotus,lotus_99881977.jpg,raw_dataset\lotus\lotus_99881977.jpg,a photo of a diseased leaf,3.22,REVIEW
+marigold,marigold_100014579.jpg,raw_dataset\marigold\marigold_100014579.jpg,a photo of blooming rose flowers,2.58,REVIEW
+marigold,marigold_114588746.jpg,raw_dataset\marigold\marigold_114588746.jpg,a photo of an insect or butterfly,3.95,REVIEW
+marigold,marigold_130347934.jpg,raw_dataset\marigold\marigold_130347934.jpg,a photo of green leaves without flowers,32.26,REVIEW
+marigold,marigold_133553469.jpg,raw_dataset\marigold\marigold_133553469.jpg,a photo of green leaves without flowers,0.11,REVIEW
+marigold,marigold_138036562.jpg,raw_dataset\marigold\marigold_138036562.jpg,a photo of an insect or butterfly,22.29,REVIEW
+marigold,marigold_143127457.jpg,raw_dataset\marigold\marigold_143127457.jpg,a photo of green leaves without flowers,0.1,REVIEW
+marigold,marigold_143552154.jpg,raw_dataset\marigold\marigold_143552154.jpg,a photo of blooming lotus flowers,6.43,REVIEW
+marigold,marigold_156394491.jpg,raw_dataset\marigold\marigold_156394491.jpg,a photo of a diseased leaf,6.0,REVIEW
+marigold,marigold_166543423.jpg,raw_dataset\marigold\marigold_166543423.jpg,a landscape without visible flowers,21.12,REVIEW
+marigold,marigold_184870119.jpg,raw_dataset\marigold\marigold_184870119.jpg,a photo of an insect or butterfly,0.0,REVIEW
+marigold,marigold_185241774.jpg,raw_dataset\marigold\marigold_185241774.jpg,a photo of blooming hibiscus flowers,29.86,REVIEW
+marigold,marigold_188588728.jpg,raw_dataset\marigold\marigold_188588728.jpg,a photo of green leaves without flowers,4.16,REVIEW
+marigold,marigold_189954950.jpg,raw_dataset\marigold\marigold_189954950.jpg,a photo of green leaves without flowers,0.26,REVIEW
+marigold,marigold_197054078.jpg,raw_dataset\marigold\marigold_197054078.jpg,a landscape without visible flowers,0.85,REVIEW
+marigold,marigold_208593856.jpg,raw_dataset\marigold\marigold_208593856.jpg,a photo of green leaves without flowers,14.4,REVIEW
+marigold,marigold_221006566.jpg,raw_dataset\marigold\marigold_221006566.jpg,a photo of green leaves without flowers,4.07,REVIEW
+marigold,marigold_224540631.jpg,raw_dataset\marigold\marigold_224540631.jpg,a photo of green leaves without flowers,1.09,REVIEW
+marigold,marigold_226177784.jpg,raw_dataset\marigold\marigold_226177784.jpg,a photo of green leaves without flowers,0.52,REVIEW
+marigold,marigold_228965847.jpg,raw_dataset\marigold\marigold_228965847.jpg,a photo of green leaves without flowers,0.22,REVIEW
+marigold,marigold_229222666.jpg,raw_dataset\marigold\marigold_229222666.jpg,a photo of green leaves without flowers,1.51,REVIEW
+marigold,marigold_231216286.jpg,raw_dataset\marigold\marigold_231216286.jpg,a photo of green leaves without flowers,0.36,REVIEW
+marigold,marigold_233441442.jpg,raw_dataset\marigold\marigold_233441442.jpg,a photo of a caterpillar,22.28,REVIEW
+marigold,marigold_236960027.jpg,raw_dataset\marigold\marigold_236960027.jpg,a photo of blooming hibiscus flowers,19.66,REVIEW
+marigold,marigold_239953950.jpg,raw_dataset\marigold\marigold_239953950.jpg,a photo of green leaves without flowers,33.56,REVIEW
+marigold,marigold_251817750.jpg,raw_dataset\marigold\marigold_251817750.jpg,a photo of green leaves without flowers,8.49,REVIEW
+marigold,marigold_262026049.jpg,raw_dataset\marigold\marigold_262026049.jpg,a photo of green leaves without flowers,9.56,REVIEW
+marigold,marigold_266617825.jpg,raw_dataset\marigold\marigold_266617825.jpg,a photo of blooming rose flowers,9.06,REVIEW
+marigold,marigold_291615575.jpg,raw_dataset\marigold\marigold_291615575.jpg,a photo of a diseased leaf,13.36,REVIEW
+marigold,marigold_293628575.jpg,raw_dataset\marigold\marigold_293628575.jpg,a photo of green leaves without flowers,2.74,REVIEW
+marigold,marigold_296476509.jpg,raw_dataset\marigold\marigold_296476509.jpg,a photo of green leaves without flowers,2.29,REVIEW
+marigold,marigold_298948744.jpg,raw_dataset\marigold\marigold_298948744.jpg,a photo of green leaves without flowers,0.36,REVIEW
+marigold,marigold_30029368.jpg,raw_dataset\marigold\marigold_30029368.jpg,a photo of an insect or butterfly,0.18,REVIEW
+marigold,marigold_336847952.jpg,raw_dataset\marigold\marigold_336847952.jpg,a photo of green leaves without flowers,19.7,REVIEW
+marigold,marigold_341310506.jpg,raw_dataset\marigold\marigold_341310506.jpg,a photo of an insect or butterfly,12.44,REVIEW
+marigold,marigold_342665098.jpg,raw_dataset\marigold\marigold_342665098.jpg,a photo of green leaves without flowers,31.86,REVIEW
+marigold,marigold_349894042.jpg,raw_dataset\marigold\marigold_349894042.jpg,a photo of blooming hibiscus flowers,15.84,REVIEW
+marigold,marigold_351369394.jpg,raw_dataset\marigold\marigold_351369394.jpg,a photo of green leaves without flowers,0.46,REVIEW
+marigold,marigold_354773770.jpg,raw_dataset\marigold\marigold_354773770.jpg,a photo of green leaves without flowers,4.96,REVIEW
+marigold,marigold_360166589.jpg,raw_dataset\marigold\marigold_360166589.jpg,a photo of green leaves without flowers,39.14,REVIEW
+marigold,marigold_380948885.jpg,raw_dataset\marigold\marigold_380948885.jpg,a photo of green leaves without flowers,1.95,REVIEW
+marigold,marigold_390492954.jpg,raw_dataset\marigold\marigold_390492954.jpg,a photo of green leaves without flowers,9.38,REVIEW
+marigold,marigold_39209353.jpg,raw_dataset\marigold\marigold_39209353.jpg,a photo of an insect or butterfly,0.78,REVIEW
+marigold,marigold_400400721.jpg,raw_dataset\marigold\marigold_400400721.jpg,a photo of blooming lotus flowers,3.77,REVIEW
+marigold,marigold_406220658.jpg,raw_dataset\marigold\marigold_406220658.jpg,a photo of green leaves without flowers,9.9,REVIEW
+marigold,marigold_410475456.jpg,raw_dataset\marigold\marigold_410475456.jpg,a photo of green leaves without flowers,26.8,REVIEW
+marigold,marigold_62843774.jpg,raw_dataset\marigold\marigold_62843774.jpg,a photo of green leaves without flowers,1.75,REVIEW
+marigold,marigold_62990982.jpg,raw_dataset\marigold\marigold_62990982.jpg,a photo of green leaves without flowers,30.61,REVIEW
+marigold,marigold_64155263.jpg,raw_dataset\marigold\marigold_64155263.jpg,a photo of a diseased leaf,0.01,REVIEW
+marigold,marigold_64864398.jpg,raw_dataset\marigold\marigold_64864398.jpg,a landscape without visible flowers,21.78,REVIEW
+marigold,marigold_73107743.jpg,raw_dataset\marigold\marigold_73107743.jpg,a photo of green leaves without flowers,17.95,REVIEW
+marigold,marigold_87001363.jpg,raw_dataset\marigold\marigold_87001363.jpg,a photo of green leaves without flowers,14.81,REVIEW
+marigold,marigold_88923407.jpg,raw_dataset\marigold\marigold_88923407.jpg,a photo of green leaves without flowers,13.64,REVIEW
+marigold,marigold_95253893.jpg,raw_dataset\marigold\marigold_95253893.jpg,a photo of green leaves without flowers,40.5,REVIEW
+marigold,marigold_96508855.jpg,raw_dataset\marigold\marigold_96508855.jpg,a photo of green leaves without flowers,1.13,REVIEW
+marigold,marigold_97846941.jpg,raw_dataset\marigold\marigold_97846941.jpg,a photo of green leaves without flowers,9.23,REVIEW
+rose,11102341464_508d558dfc_n.jpg,raw_dataset\rose\11102341464_508d558dfc_n.jpg,a landscape without visible flowers,3.87,REVIEW
+rose,11694025703_9a906fedc1_n.jpg,raw_dataset\rose\11694025703_9a906fedc1_n.jpg,a landscape without visible flowers,1.57,REVIEW
+rose,12243069253_e512464095_n.jpg,raw_dataset\rose\12243069253_e512464095_n.jpg,a photo of blooming tagetes marigold flowers,25.43,REVIEW
+rose,12323085443_8ac0cdb713_n.jpg,raw_dataset\rose\12323085443_8ac0cdb713_n.jpg,a photo of green leaves without flowers,3.12,REVIEW
+rose,12450781274_eb78723921.jpg,raw_dataset\rose\12450781274_eb78723921.jpg,a landscape without visible flowers,4.01,REVIEW
+rose,13235124703_a7e1266e44.jpg,raw_dataset\rose\13235124703_a7e1266e44.jpg,a landscape without visible flowers,8.91,REVIEW
+rose,1392579828_ab5a139052.jpg,raw_dataset\rose\1392579828_ab5a139052.jpg,a photo of blooming lotus flowers,21.54,REVIEW
+rose,14107161906_5737e0e4ec.jpg,raw_dataset\rose\14107161906_5737e0e4ec.jpg,a photo of blooming lotus flowers,29.31,REVIEW
+rose,14414117598_cf70df30de.jpg,raw_dataset\rose\14414117598_cf70df30de.jpg,a photo of blooming lotus flowers,41.31,REVIEW
+rose,14414123198_24606fb32d.jpg,raw_dataset\rose\14414123198_24606fb32d.jpg,a photo of a caterpillar,4.22,REVIEW
+rose,14573732424_1bb91e2e42_n.jpg,raw_dataset\rose\14573732424_1bb91e2e42_n.jpg,a photo of blooming lotus flowers,24.93,REVIEW
+rose,15061894841_e5aca59ecd_n.jpg,raw_dataset\rose\15061894841_e5aca59ecd_n.jpg,a photo of blooming plumeria frangipani flowers,24.8,REVIEW
+rose,15174615529_144ae28bdb_n.jpg,raw_dataset\rose\15174615529_144ae28bdb_n.jpg,a photo of blooming hibiscus flowers,5.1,REVIEW
+rose,15186434972_e353da940a.jpg,raw_dataset\rose\15186434972_e353da940a.jpg,a photo of blooming tagetes marigold flowers,21.16,REVIEW
+rose,15255964274_cf2ecdf702.jpg,raw_dataset\rose\15255964274_cf2ecdf702.jpg,a photo of blooming tagetes marigold flowers,2.59,REVIEW
+rose,15255964454_0a64eb67fa.jpg,raw_dataset\rose\15255964454_0a64eb67fa.jpg,a photo of blooming tagetes marigold flowers,1.37,REVIEW
+rose,15419696882_9394168a10_n.jpg,raw_dataset\rose\15419696882_9394168a10_n.jpg,a landscape without visible flowers,0.11,REVIEW
+rose,15537825851_a80b6321d7_n.jpg,raw_dataset\rose\15537825851_a80b6321d7_n.jpg,a photo of a diseased leaf,0.25,REVIEW
+rose,15566697073_9a214b700e_n.jpg,raw_dataset\rose\15566697073_9a214b700e_n.jpg,a photo of blooming hibiscus flowers,19.07,REVIEW
+rose,15602874619_03fd934bed.jpg,raw_dataset\rose\15602874619_03fd934bed.jpg,a landscape without visible flowers,3.41,REVIEW
+rose,15750320284_22ef21c682.jpg,raw_dataset\rose\15750320284_22ef21c682.jpg,a photo of green leaves without flowers,2.33,REVIEW
+rose,15859434664_67bf3ef29f.jpg,raw_dataset\rose\15859434664_67bf3ef29f.jpg,a photo of blooming lotus flowers,21.23,REVIEW
+rose,15901230359_1819e96b89_n.jpg,raw_dataset\rose\15901230359_1819e96b89_n.jpg,a photo of blooming hibiscus flowers,11.81,REVIEW
+rose,15999816377_4b95e0b538_n.jpg,raw_dataset\rose\15999816377_4b95e0b538_n.jpg,a photo of an insect or butterfly,7.07,REVIEW
+rose,16051111039_0f0626a241_n.jpg,raw_dataset\rose\16051111039_0f0626a241_n.jpg,a photo of blooming tagetes marigold flowers,38.76,REVIEW
+rose,16209331331_343c899d38.jpg,raw_dataset\rose\16209331331_343c899d38.jpg,a landscape without visible flowers,21.86,REVIEW
+rose,16258946661_f9739cdc0a.jpg,raw_dataset\rose\16258946661_f9739cdc0a.jpg,a photo of blooming lotus flowers,37.42,REVIEW
+rose,16316557109_7fc55c1cbc_m.jpg,raw_dataset\rose\16316557109_7fc55c1cbc_m.jpg,a photo of blooming lotus flowers,1.17,REVIEW
+rose,16334786972_1b3e71cab8_m.jpg,raw_dataset\rose\16334786972_1b3e71cab8_m.jpg,a photo of blooming hibiscus flowers,17.66,REVIEW
+rose,16424992340_c1d9eb72b4.jpg,raw_dataset\rose\16424992340_c1d9eb72b4.jpg,a landscape without visible flowers,8.78,REVIEW
+rose,16449467833_d82aac5749_m.jpg,raw_dataset\rose\16449467833_d82aac5749_m.jpg,a landscape without visible flowers,5.75,REVIEW
+rose,16484100863_979beacb08.jpg,raw_dataset\rose\16484100863_979beacb08.jpg,a landscape without visible flowers,1.51,REVIEW
+rose,1667199972_7ba7d999c1_m.jpg,raw_dataset\rose\1667199972_7ba7d999c1_m.jpg,a photo of blooming tagetes marigold flowers,10.68,REVIEW
+rose,1788484468_f73afa6c32_n.jpg,raw_dataset\rose\1788484468_f73afa6c32_n.jpg,a photo of blooming hibiscus flowers,41.25,REVIEW
+rose,17953368844_be3d18cf30_m.jpg,raw_dataset\rose\17953368844_be3d18cf30_m.jpg,a photo of green leaves without flowers,0.73,REVIEW
+rose,180613732_3a7aba0b80_n.jpg,raw_dataset\rose\180613732_3a7aba0b80_n.jpg,a photo of green leaves without flowers,3.97,REVIEW
+rose,18760363474_a707331322_n.jpg,raw_dataset\rose\18760363474_a707331322_n.jpg,a photo of blooming hibiscus flowers,41.21,REVIEW
+rose,19919867648_043cf02fc3.jpg,raw_dataset\rose\19919867648_043cf02fc3.jpg,a photo of blooming lotus flowers,1.38,REVIEW
+rose,2448812029_047d981092_m.jpg,raw_dataset\rose\2448812029_047d981092_m.jpg,a landscape without visible flowers,7.17,REVIEW
+rose,2535466143_5823e48b63.jpg,raw_dataset\rose\2535466143_5823e48b63.jpg,a photo of blooming lotus flowers,0.57,REVIEW
+rose,2535466393_6556afeb2f_m.jpg,raw_dataset\rose\2535466393_6556afeb2f_m.jpg,a photo of blooming lotus flowers,4.61,REVIEW
+rose,2536282942_b5ca27577e.jpg,raw_dataset\rose\2536282942_b5ca27577e.jpg,a photo of blooming lotus flowers,0.07,REVIEW
+rose,2777518561_105abc8cfc_n.jpg,raw_dataset\rose\2777518561_105abc8cfc_n.jpg,a landscape without visible flowers,29.27,REVIEW
+rose,2863863372_605e29c03e_m.jpg,raw_dataset\rose\2863863372_605e29c03e_m.jpg,a photo of tree branches without flowers,3.95,REVIEW
+rose,3045046293_57f6d52065_m.jpg,raw_dataset\rose\3045046293_57f6d52065_m.jpg,a landscape without visible flowers,1.45,REVIEW
+rose,3052753519_d087aaeacb_n.jpg,raw_dataset\rose\3052753519_d087aaeacb_n.jpg,a photo of blooming hibiscus flowers,32.65,REVIEW
+rose,3072908271_08764c732a_m.jpg,raw_dataset\rose\3072908271_08764c732a_m.jpg,a landscape without visible flowers,19.85,REVIEW
+rose,3102535578_ec8c12a7b6_m.jpg,raw_dataset\rose\3102535578_ec8c12a7b6_m.jpg,a photo of blooming lotus flowers,22.65,REVIEW
+rose,3145692843_d46ba4703c.jpg,raw_dataset\rose\3145692843_d46ba4703c.jpg,a photo of blooming lotus flowers,3.1,REVIEW
+rose,326541992_d542103ca8_n.jpg,raw_dataset\rose\326541992_d542103ca8_n.jpg,a photo of tree branches without flowers,7.96,REVIEW
+rose,3713368809_eba7fa2fbf_m.jpg,raw_dataset\rose\3713368809_eba7fa2fbf_m.jpg,a landscape without visible flowers,0.88,REVIEW
+rose,3921794817_276eb4386b.jpg,raw_dataset\rose\3921794817_276eb4386b.jpg,a landscape without visible flowers,11.46,REVIEW
+rose,4243078361_7b92a932cd_n.jpg,raw_dataset\rose\4243078361_7b92a932cd_n.jpg,a photo of blooming lotus flowers,3.51,REVIEW
+rose,4248222578_b4d5868b32.jpg,raw_dataset\rose\4248222578_b4d5868b32.jpg,a landscape without visible flowers,8.24,REVIEW
+rose,4256169180_55df2048a0.jpg,raw_dataset\rose\4256169180_55df2048a0.jpg,a photo of an insect or butterfly,4.75,REVIEW
+rose,4558025386_2c47314528.jpg,raw_dataset\rose\4558025386_2c47314528.jpg,a photo of blooming lotus flowers,32.34,REVIEW
+rose,4588034197_e300b0872a_n.jpg,raw_dataset\rose\4588034197_e300b0872a_n.jpg,a photo of blooming tagetes marigold flowers,2.39,REVIEW
+rose,4723876257_d87b781986.jpg,raw_dataset\rose\4723876257_d87b781986.jpg,a landscape without visible flowers,0.03,REVIEW
+rose,4731069260_b270f47803_n.jpg,raw_dataset\rose\4731069260_b270f47803_n.jpg,a landscape without visible flowers,3.52,REVIEW
+rose,475936554_a2b38aaa8e.jpg,raw_dataset\rose\475936554_a2b38aaa8e.jpg,a photo of a caterpillar,0.45,REVIEW
+rose,5148639829_781eb7d346.jpg,raw_dataset\rose\5148639829_781eb7d346.jpg,a landscape without visible flowers,0.01,REVIEW
+rose,515121050_dcb99890be.jpg,raw_dataset\rose\515121050_dcb99890be.jpg,a photo of blooming tagetes marigold flowers,22.37,REVIEW
+rose,5193918046_d44e4fcd75_m.jpg,raw_dataset\rose\5193918046_d44e4fcd75_m.jpg,a photo of tree branches without flowers,27.19,REVIEW
+rose,5570018782_c56bee942f.jpg,raw_dataset\rose\5570018782_c56bee942f.jpg,a landscape without visible flowers,27.58,REVIEW
+rose,5840476802_dfa40deb1f_m.jpg,raw_dataset\rose\5840476802_dfa40deb1f_m.jpg,a photo of blooming lotus flowers,22.66,REVIEW
+rose,5897035797_e67bf68124_n.jpg,raw_dataset\rose\5897035797_e67bf68124_n.jpg,a photo of an insect or butterfly,39.38,REVIEW
+rose,6069602140_866eecf7c2_m.jpg,raw_dataset\rose\6069602140_866eecf7c2_m.jpg,a landscape without visible flowers,12.48,REVIEW
+rose,6241886381_cc722785af.jpg,raw_dataset\rose\6241886381_cc722785af.jpg,a photo of blooming tagetes marigold flowers,5.84,REVIEW
+rose,6280787884_141cd7b382_n.jpg,raw_dataset\rose\6280787884_141cd7b382_n.jpg,a photo of a diseased leaf,11.14,REVIEW
+rose,6309548569_932fee8313_m.jpg,raw_dataset\rose\6309548569_932fee8313_m.jpg,a photo of blooming hibiscus flowers,11.68,REVIEW
+rose,6347846935_51e3dc2481_n.jpg,raw_dataset\rose\6347846935_51e3dc2481_n.jpg,a photo of blooming lotus flowers,35.85,REVIEW
+rose,6347847065_83cf87333b_n.jpg,raw_dataset\rose\6347847065_83cf87333b_n.jpg,a photo of blooming hibiscus flowers,13.92,REVIEW
+rose,6690926183_afedba9f15_n.jpg,raw_dataset\rose\6690926183_afedba9f15_n.jpg,a photo of blooming hibiscus flowers,0.22,REVIEW
+rose,7211616670_2d49ecb3a5_m.jpg,raw_dataset\rose\7211616670_2d49ecb3a5_m.jpg,a photo of blooming lotus flowers,12.91,REVIEW
+rose,8442304572_2fdc9c7547_n.jpg,raw_dataset\rose\8442304572_2fdc9c7547_n.jpg,a photo of blooming tagetes marigold flowers,9.98,REVIEW
+rose,8462246855_1bdfee7478.jpg,raw_dataset\rose\8462246855_1bdfee7478.jpg,a landscape without visible flowers,0.03,REVIEW
+rose,8524505546_b242bd4928_n.jpg,raw_dataset\rose\8524505546_b242bd4928_n.jpg,a photo of blooming lotus flowers,41.55,REVIEW
+rose,8775267816_726ddc6d92_n.jpg,raw_dataset\rose\8775267816_726ddc6d92_n.jpg,a photo of blooming lotus flowers,24.76,REVIEW
+rose,9216321995_83df405ea9.jpg,raw_dataset\rose\9216321995_83df405ea9.jpg,a photo of blooming lotus flowers,38.04,REVIEW
+rose,9298314004_c1a8146521.jpg,raw_dataset\rose\9298314004_c1a8146521.jpg,a photo of blooming hibiscus flowers,17.06,REVIEW
+rose,9300754115_dd79670066_n.jpg,raw_dataset\rose\9300754115_dd79670066_n.jpg,a landscape without visible flowers,39.07,REVIEW
+rose,9337528427_3d09b7012b.jpg,raw_dataset\rose\9337528427_3d09b7012b.jpg,a photo of blooming tagetes marigold flowers,1.39,REVIEW
+rose,9369421752_db1ab2a6a4_m.jpg,raw_dataset\rose\9369421752_db1ab2a6a4_m.jpg,a landscape without visible flowers,16.29,REVIEW
+rose,9406573080_60eab9278e_n.jpg,raw_dataset\rose\9406573080_60eab9278e_n.jpg,a photo of an insect or butterfly,0.3,REVIEW

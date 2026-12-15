@@ -1,0 +1,77 @@
+FLOWER CLASSIFICATION PROJECT — REFERENCES
+
+1. DATASET SOURCES
+
+iNaturalist — Flower Image Dataset
+https://www.inaturalist.org/
+
+TensorFlow — Flower Photos Dataset
+https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz
+
+Wikimedia Commons — Garden Rose Images
+https://commons.wikimedia.org/
+
+2. DEEP LEARNING MODELS
+
+MobileNetV2: Inverted Residuals and Linear Bottlenecks
+Sandler et al., 2018.
+https://arxiv.org/abs/1801.04381
+
+EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks
+Tan and Le, 2019.
+https://arxiv.org/abs/1905.11946
+
+3. FRAMEWORKS AND DOCUMENTATION
+
+Python
+https://www.python.org/
+
+TensorFlow
+https://www.tensorflow.org/
+
+Keras
+https://keras.io/
+
+Scikit-learn
+https://scikit-learn.org/
+
+NumPy
+https://numpy.org/
+
+Pandas
+https://pandas.pydata.org/
+
+Matplotlib
+https://matplotlib.org/
+
+4. DATASET CLEANING AND IMAGE PROCESSING
+
+ImageHash
+https://github.com/JohannesBuchner/imagehash
+
+Pillow
+https://pillow.readthedocs.io/
+
+CLIP
+https://github.com/openai/CLIP
+
+5. DEVELOPMENT TOOLS
+
+Visual Studio Code
+https://code.visualstudio.com/
+
+Jupyter Notebook
+https://jupyter.org/
+
+6. PROJECT DATA RECORDS
+
+- new_image_sources.csv
+- fresh_test_sources.csv
+- garden_rose_sources.csv
+- prediction_sources.txt
+- rose_dataset_LICENSE.txt
+- clean_split_manifest.csv
+- dataset_cleaning_report.csv
+- clean_data_leakage_report.csv
+
+These files contain supporting dataset records, image sources, licensing information, and data verification reports.
